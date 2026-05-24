@@ -1,0 +1,18 @@
+{
+  "name": "BagelBytes POS",
+  "short_name": "BagelBytes",
+  "description": "Complete restaurant POS system for bagel shops",
+  "theme_color": "#6F4E37",
+  "background_color": "#FAF6F0",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/images/bagel-plain.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

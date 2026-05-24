@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 96%;
+    --foreground: 20 44% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 44% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 44% 12%;
+    --primary: 24 32% 33%;
+    --primary-foreground: 36 33% 96%;
+    --secondary: 33 35% 82%;
+    --secondary-foreground: 20 44% 12%;
+    --muted: 30 20% 85%;
+    --muted-foreground: 24 10% 55%;
+    --accent: 0 48% 80%;
+    --accent-foreground: 20 44% 12%;
+    --destructive: 1 72% 56%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 33 35% 82%;
+    --input: 33 35% 82%;
+    --ring: 24 32% 33%;
+    --radius: 0.625rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FAF6F0;
+    color: #2C1810;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  * {
+    @apply border-border;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D5C5C8;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9B8E82;
+}
+
+/* Hide scrollbar for POS */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Touch-friendly */
+@layer base {
+  button, a {
+    touch-action: manipulation;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
